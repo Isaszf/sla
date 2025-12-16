@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como hackers realmente invadem sistemas?</title>
+</head>
+
+    <link rel="stylesheet" href="style.css">
+
+<body>
+    
+    <section id="home">
+
+        <h1>Como hackers realmente invadem Sistemas </h1>
+
+            <p class="subtitulo">Aprenda os métodos e como se proteger no mundo digital.</p>
+            <img src="">
+            <blockquote>"Entenda como os hackers atacam e aprenda a se defender."</blockquote>
+
+    </section>
+
+    <section id="metodos">
+
+        <h2>Métodos de Invasão</h2>
+        
+    <div class="container-cards">
+        <div class="card">
+            <h3>Scanning (Escaneamento)</h3>
+            <p>É a fase de reconhecimento onde o invasor identifica portas abertas, serviços ativos e sistemas operacionais em uma rede para encontrar possíveis brechas.</p>
+            <span><strong>Exemplo:</strong>Um hacker usa uma ferramenta chamada Nmap para listar quais computadores de uma empresa estão conectados à internet e quais programas eles estão rodando.</span>
+        </div>
+    
+
+        <div class="card">
+            <h3>SQL Injection (Injeção de SQL)</h3>
+            <p>Ocorre quando um invasor insere comandos maliciosos em campos de formulários (como login) para manipular o banco de dados e acessar dados sigilosos.</p>
+            <span><strong>Exemplo:</strong>Em vez de digitar um nome de usuário, o invasor digita ' OR '1'='1, enganando o sistema para permitir o acesso sem uma senha válida.</span>
+        </div>
+        
+        <div class="card">
+            <h3>XSS (Cross-Site Scripting)</h3>
+            <p>O invasor injeta scripts maliciosos (geralmente JavaScript) em páginas web legítimas para que eles sejam executados no navegador de outros usuários, roubando cookies ou sessões.</p>
+            <span><strong>Exemplo:</strong>Um invasor posta um comentário em um blog contendo um código que, quando lido por outros usuários, envia a senha deles automaticamente para o servidor do hacker.</span>
+        </div>
+
+        <div class="card">
+            <h3>Engenharia Social</h3>
+            <p>O que é: É a manipulação psicológica de pessoas para que elas divulguem informações confidenciais ou realizem ações como baixar arquivos perigosos.</p>
+            <span><strong>Exemplo:</strong>Alguém liga para um funcionário fingindo ser do suporte técnico e pede a senha dele para "corrigir um erro urgente no sistema".</span>
+        </div>
+
+        <div class="card">
+            <h3>Força Bruta (Brute Force)</h3>
+            <p>Uma técnica de tentativa e erro onde softwares testam milhares de combinações de senhas por segundo até encontrar a correta.</p>
+            <span><strong>Exemplo:</strong>Um programa tenta sucessivamente as senhas "123456", "admin", "senha1" até conseguir entrar na conta de um usuário.</span>
+        </div>
+
+        <div class="card">
+            <h3>Phishing</h3>
+            <p>O envio de mensagens fraudulentas (e-mail, SMS) que fingem ser de fontes confiáveis para enganar a vítima e obter dados como cartões de crédito.</p>
+            <span><strong>Exemplo:</strong>Você recebe um e-mail falso do seu banco dizendo que sua conta será bloqueada se você não clicar em um link e "confirmar seus dados".</span>
+        </div>
+        
+        <div class="card">
+            <h3>Ransomware</h3>
+            <p>Um tipo de malware que criptografa os arquivos da vítima, tornando-os inacessíveis, e exige o pagamento de um "resgate" (geralmente em criptomoedas) para liberá-los.</p>
+            <span><strong>Exemplo:</strong> Uma empresa clica em um anexo malicioso e, minutos depois, todos os seus documentos estão bloqueados com um aviso de que devem pagar R$ 50.000 para recuperá-los.</span>
+        </div>
+
+        <div class="card">
+            <h3>Ataques a APIs</h3>
+            <p>Explora vulnerabilidades na comunicação entre diferentes softwares (APIs), tentando interceptar dados ou realizar ações não autorizadas entre o aplicativo e o servidor.</p>
+            <span><strong>Exemplo:</strong> Um invasor altera o ID do usuário na URL de uma requisição de aplicativo para visualizar os dados bancários de outra pessoa em vez dos seus.</span>
+        </div>
+
+        <div class="card">
+            <h3>Vulnerabilidades CVE</h3>
+            <p>CVE (Common Vulnerabilities and Exposures) é uma lista pública de falhas de segurança conhecidas em softwares. Invasores buscam sistemas que ainda não foram atualizados para explorar essas falhas.</p>
+            <span><strong>Exemplo:</strong> Um hacker descobre que uma empresa usa uma versão antiga do Windows que possui a vulnerabilidade CVE-2017-0144 (WannaCry) e a invade por ali.</span>
+        </div>
+
+        <div class="card">
+            <h3>Exploits Automatizados</h3>
+            <p>São ferramentas ou scripts prontos que procuram e atacam vulnerabilidades automaticamente, sem que o hacker precise fazer cada passo manualmente.</p>
+            <span><strong>Exemplo:</strong> O uso do framework Metasploit, que permite selecionar uma vulnerabilidade conhecida e disparar um "ataque pronto" contra um servidor alvo com apenas um clique.</span>
+        </div>
+    </div>
+    </section>
+
+    <section id="ferramentas">...</section>
+
+        <h2>Ferramentas Usadas</h2>
+            <table>
+                <tr>
+                    <th>Ferramenta</th>
+                    <th>Para que serve</th>
+                    <th>Como ajuda no ataque</th>
+                    <th>Defesa</th>
+                </tr>
+                <tr>
+                    <td>Nmap (Network Mapper)</td>
+                    <td>Identificar dispositivos ativos em uma rede, descobrir portas abertas e detectar sistemas operacionais ou serviços (versões de software).</td>
+                    <td>Permite o mapeamento da superfície de ataque. O hacker descobre exatamente quais portas estão "escuta</td>
+                    <td>Configurar firewalls para bloquear tráfego desnecessário, desativar serviços não utilizados e implementar sistemas de detecção de intrusão (IDS) que alertem sobre varreduras de portas.</td>
+                </tr>
+            </table>
+
+        <h2>Ferramentas Usadas</h2>
+            <table>
+                    <td> Metasploit Framework</td>
+                    <td>Automação da exploração de vulnerabilidades conhecidas em sistemas e redes.</td>
+                    <td>Uma vez que o hacker identifica uma vulnerabilidade (via Nmap, por exemplo), ele usa o Metasploit para entregar a carga útil (payload), ganhando acesso remoto ao sistema da vítima.</td>
+                    <td>Manter todos os sistemas e softwares atualizados (patch management), pois o Metasploit foca principalmente em falhas já documentadas e corrigidas por fabricantes.</td>
+                </tr>
+            </table>    
+
+        <h2>Ferramentas Usadas</h2>
+            <table>
+                    <td>Kali Linux</td>
+                    <td>Fornecer um ambiente de trabalho completo e otimizado para testes de invasão e perícia digital.</td>
+                    <td>Centraliza todas as fases do ataque (reconhecimento, exploração, pós-exploração) em um único sistema operacional altamente customizável.</td>
+                    <td>Por ser um SO de ataque, a defesa contra o Kali envolve a defesa em profundidade da rede (firewalls, criptografia e monitoramento de logs) para dificultar a vida de quem o opera.</td>
+                </tr>
+            </table>    
+
+        <h2>Ferramentas Usadas</h2>
+            <table>
+                    <td>Wireshark</td>
+                    <td>Capturar e analisar o tráfego de rede em tempo real (sniffing).</td>
+                    <td>Se o tráfego não estiver criptografado, o hacker pode capturar senhas, cookies de autenticação e informações sensíveis que passam pela rede.</td>
+                    <td>Uso obrigatório de criptografia (HTTPS, SSH, VPN) em todas as comunicações. Se os dados estiverem criptografados, o Wireshark verá apenas códigos ilegíveis.</td>
+                </tr>
+            </table>    
+
+6. Hydra
+Uma ferramenta de login paralelo muito rápida, usada para testar diversas combinações de credenciais.
+
+Para que serve: Realizar ataques de força bruta (brute force) ou ataques de dicionário contra serviços de autenticação (como SSH, FTP, HTTP Form, etc.).
+
+Como ajuda no ataque: Tenta milhares de combinações de usuários e senhas por minuto até encontrar uma conta válida para invadir o sistema.
+
+Medidas de defesa: Implementar políticas de senhas fortes, autenticação de dois fatores (2FA) e bloqueio de conta (account lockout) após um número específico de tentativas falhas.
+    <section id="protecao">...</section>
+    <section id="casos-reais">...</section>
+
+</body>
+
+</body>
+</html>
