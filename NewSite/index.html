@@ -106,8 +106,10 @@
                 </tr>
             </table>
 
-        <h2>Ferramentas Usadas</h2>
+/*.*/
+
             <table>
+                <tr>
                     <td> Metasploit Framework</td>
                     <td>Automação da exploração de vulnerabilidades conhecidas em sistemas e redes.</td>
                     <td>Uma vez que o hacker identifica uma vulnerabilidade (via Nmap, por exemplo), ele usa o Metasploit para entregar a carga útil (payload), ganhando acesso remoto ao sistema da vítima.</td>
@@ -115,8 +117,10 @@
                 </tr>
             </table>    
 
-        <h2>Ferramentas Usadas</h2>
+/*.*/
+
             <table>
+                <tr>
                     <td>Kali Linux</td>
                     <td>Fornecer um ambiente de trabalho completo e otimizado para testes de invasão e perícia digital.</td>
                     <td>Centraliza todas as fases do ataque (reconhecimento, exploração, pós-exploração) em um único sistema operacional altamente customizável.</td>
@@ -124,24 +128,60 @@
                 </tr>
             </table>    
 
-        <h2>Ferramentas Usadas</h2>
+/*.*/
+
             <table>
+                 <tr>
                     <td>Wireshark</td>
                     <td>Capturar e analisar o tráfego de rede em tempo real (sniffing).</td>
                     <td>Se o tráfego não estiver criptografado, o hacker pode capturar senhas, cookies de autenticação e informações sensíveis que passam pela rede.</td>
                     <td>Uso obrigatório de criptografia (HTTPS, SSH, VPN) em todas as comunicações. Se os dados estiverem criptografados, o Wireshark verá apenas códigos ilegíveis.</td>
                 </tr>
             </table>    
+           
 
-6. Hydra
-Uma ferramenta de login paralelo muito rápida, usada para testar diversas combinações de credenciais.
+            <table>
+                <tr>
+                    <td>Hydra</td>
+                    <td>Realizar ataques de força bruta (brute force) ou ataques de dicionário contra serviços de autenticação (como SSH, FTP, HTTP Form, etc.).</td>
+                    <td>Tenta milhares de combinações de usuários e senhas por minuto até encontrar uma conta válida para invadir o sistema.</td>
+                    <td>Implementar políticas de senhas fortes, autenticação de dois fatores (2FA) e bloqueio de conta (account lockout) após um número específico de tentativas falhas.</td>
+                </tr>
+    </table>
+</section>
 
-Para que serve: Realizar ataques de força bruta (brute force) ou ataques de dicionário contra serviços de autenticação (como SSH, FTP, HTTP Form, etc.).
+   
+    <section id="protecao">
 
-Como ajuda no ataque: Tenta milhares de combinações de usuários e senhas por minuto até encontrar uma conta válida para invadir o sistema.
+    <h2>Como Proteger um Sistema</h2>
+    <ul>
 
-Medidas de defesa: Implementar políticas de senhas fortes, autenticação de dois fatores (2FA) e bloqueio de conta (account lockout) após um número específico de tentativas falhas.
-    <section id="protecao">...</section>
+        <li><strong>​Aplicar Updates:</strong> Manter o sistema operacional e todas as bibliotecas de terceiros atualizados é a defesa número um contra vulnerabilidades conhecidas. Desenvolvedores mal-intencionados exploram falhas em versões antigas que já possuem correções disponíveis.</li>
+
+        <li><strong>Firewalls:</strong>Atuam como uma barreira de segurança que monitora e filtra o tráfego de rede com base em regras predefinidas. Eles impedem que acessos não autorizados cheguem à rede interna, bloqueando pacotes de dados suspeitos.</li>
+
+        <li><strong>Limitar Portas Abertas:</strong>Reduzir a superfície de ataque fechando portas de comunicação que não estão em uso pelo sistema. Quanto menos portas estiverem abertas, menores são as chances de um invasor encontrar uma brecha de entrada.</li>
+
+        <li><strong>Backup Frequente:</strong>Garante a disponibilidade dos dados em caso de ataques de ransomware ou falhas críticas de hardware. Uma rotina de backup bem estruturada permite a recuperação rápida do sistema com o mínimo de perda de informações.</li>
+
+        <li><strong>MFA (Autenticação de Dois Fatores):</strong>Adiciona uma camada extra de segurança exigindo, além da senha, um segundo código enviado por SMS, e-mail ou aplicativo. Isso impede o acesso mesmo que as credenciais do usuário tenham sido roubadas.</li>
+
+        <li><strong>Senhas Fortes:</strong>Incentivar ou exigir o uso de combinações complexas de caracteres dificulta ataques de força bruta. Senhas robustas são a primeira linha de defesa contra o sequestro de contas de usuários e administradores. suspeitos.</li>
+
+        <li><strong>Políticas de Acesso:</strong>Baseiam-se no "princípio do menor privilégio", onde cada usuário possui apenas as permissões necessárias para realizar sua função. Isso limita o estrago potencial caso uma conta individual seja comprometida.</li>
+
+        <li><strong>Criptografia:</strong>Protege a confidencialidade dos dados, transformando informações legíveis em códigos que só podem ser lidos com uma chave específica. Deve ser aplicada tanto aos dados armazenados (at rest) quanto aos dados em trânsito (in transit).</li>
+
+        <li><strong>Validações no Back-end:</strong>Todo dado enviado pelo usuário deve ser verificado no servidor, nunca confiando apenas na validação do navegador. Isso evita que usuários mal-intencionados contornem as regras da interface para enviar dados maliciosos.</li>
+
+        <li><strong>Uso de Prepared Statements:</strong>Atuam como uma barreira de segurança que monitora e filtra o tráfego de rede com base em regras predefinidas. Eles impedem que acessos não autorizados cheguem à rede interna, bloqueando pacotes de dados suspeitos.</li>
+
+    </ul>
+</section>
+
+
+</section>
+
     <section id="casos-reais">...</section>
 
 </body>
